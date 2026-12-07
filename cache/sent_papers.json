@@ -449,7 +449,17 @@
     "https://openalex.org/W7106172866": "2026-11-30T21:55:25.377558",
     "https://openalex.org/W7129550205": "2026-11-30T21:55:25.377558",
     "https://openalex.org/W7240061609": "2026-11-30T21:55:25.377558",
-    "https://openalex.org/W7240023895": "2026-11-30T21:55:25.377558"
+    "https://openalex.org/W7240023895": "2026-11-30T21:55:25.377558",
+    "https://openalex.org/W7162024553": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7225183460": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7220401992": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7166036664": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7125191802": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7221795113": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7240099927": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7247439957": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7140185701": "2026-12-07T22:25:34.249055",
+    "https://openalex.org/W7237930664": "2026-12-07T22:25:34.249055"
   },
   "titles": {
     "lammpskokkos performance portable molecular dynamics across exascale architectures": "2026-01-31T10:59:35.561553",
@@ -901,6 +911,16 @@
     "specter fast moe inference via quantizationenabled multistep speculative offloading": "2026-11-30T21:55:25.377558",
     "tensorcircuitng a universal composable and scalable platform for quantum computing and quantum simulation": "2026-11-30T21:55:25.377558",
     "sequential portfolio optimizer spocpu and spogpu c interiorpoint solvers and differentiable layers for quadratic cone programs": "2026-11-30T21:55:25.377558",
-    "dont waste the population postanneal refinement for combinatorial optimization": "2026-11-30T21:55:25.377558"
+    "dont waste the population postanneal refinement for combinatorial optimization": "2026-11-30T21:55:25.377558",
+    "nanocp taming load imbalance in dataexpert parallel decoding under variablelength workloads": "2026-12-07T22:25:34.249055",
+    "bitllm efficient lowbit conversionhiding llm decoding on mobile gpus": "2026-12-07T22:25:34.249055",
+    "edgeagent orchestrating ondevice llm inference for enduser multiagent systems on cpugpu unified memory architectures": "2026-12-07T22:25:34.249055",
+    "approxhdc approximation tuning for hyperdimensional computing": "2026-12-07T22:25:34.249055",
+    "sutradhara an intelligent orchestratorengine codesign for toolbased agentic inference": "2026-12-07T22:25:34.249055",
+    "forge procedural weight generation for sparse moe inference": "2026-12-07T22:25:34.249055",
+    "fragmentconstrained ionic liquid screening with a compositional gaussian process surrogate and an uncertaintyaware multiobjective acquisition function": "2026-12-07T22:25:34.249055",
+    "an edgecloud collaborative gnntransformer framework for realtime urban traffic flow prediction": "2026-12-07T22:25:34.249055",
+    "sparsedvfs sparsityaware dvfs for energyefficient edge inference": "2026-12-07T22:25:34.249055",
+    "machine learning based user activity detection in non orthogonal multiple access systems using light fusion net": "2026-12-07T22:25:34.249055"
   }
 }
